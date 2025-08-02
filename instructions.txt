@@ -1,0 +1,38 @@
+Usage Instructions:
+
+Python Version:
+Save as git_scanner.py
+Make executable: chmod +x git_scanner.py
+Run: python git_scanner.py /path/to/repos like c:/users/tj/source/repos
+Or: ./git_scanner.py /path/to/repos -o my_report.txt
+
+Bash Version:
+Save as git_scanner.sh
+Make executable: chmod +x git_scanner.sh
+Run: ./git_scanner.sh /path/to/repos
+Or: ./git_scanner.sh /path/to/repos custom_report.txt
+
+Powershell Version:
+
+# Basic usage
+.\git_scanner.ps1 "C:\Users\vwf76576\source\repos"
+
+# With custom output file
+.\git_scanner.ps1 "C:\Users\vwf76576\source\repos" "my_git_report.txt"
+
+# Using named parameters
+.\git_scanner.ps1 -ReposDirectory "C:\Users\vwf76576\source\repos" -OutputFile "report.txt"
+
+Features:
+Comprehensive Scanning: Finds all Git repositories in a directory
+Detailed Status: Shows uncommitted changes, untracked files, and unpushed commits
+Remote Tracking: Identifies repositories with unpushed commits
+Actionable Report: Provides specific Git commands to resolve issues
+Error Handling: Gracefully handles repositories with issues
+Formatted Output: Clean, readable text report with sections for summary, details, and actions
+The report will include:
+
+Executive summary of repositories needing attention
+Detailed status for each repository
+Specific Git commands to commit and push changes
+Timestamp and scan statistics
